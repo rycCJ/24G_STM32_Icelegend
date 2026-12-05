@@ -1,0 +1,36 @@
+{
+  "source": "D:\\Iclegend\\process_data\\RadarData\\2026_11_29_21_00_55\\RadarData_1.dat",
+  "config": "D:\\Iclegend\\process_data\\RadarData\\2026_11_29_21_00_55\\FILE_Radar_Config.ini",
+  "outer_type_counts": {
+    "0": 24252,
+    "129": 757,
+    "128": 757
+  },
+  "checksum_valid_fft_packets": 24252,
+  "duplicate_packets": 0,
+  "shape": [
+    758,
+    2,
+    16,
+    8
+  ],
+  "complete_frames": 757,
+  "missing_rx_chirp": 4,
+  "first_last_id_mod16": [
+    11,
+    0
+  ],
+  "selected_chirp": 0,
+  "bin_spacing_m": 0.6682703823454483,
+  "nominal_frame_rate_hz": 50.0,
+  "contiguous_plot_frame_indices": [
+    1,
+    757
+  ],
+  "spectrum_samples": 757,
+  "fft_spacing_hz": 0.06605019815059444,
+  "selected_bins": {
+    "RX0": 0,
+    "RX1": 0
+  }
+}
