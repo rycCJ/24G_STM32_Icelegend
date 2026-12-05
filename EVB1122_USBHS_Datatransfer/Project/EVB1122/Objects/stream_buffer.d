@@ -1,0 +1,14 @@
+.\objects\stream_buffer.o: ..\..\Middleware\freertos\stream_buffer.c
+.\objects\stream_buffer.o: D:\APPS\Keil539\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\stream_buffer.o: D:\APPS\Keil539\ARM\ARMCC\Bin\..\include\string.h
+.\objects\stream_buffer.o: ..\..\Middleware\freertos\include\FreeRTOS.h
+.\objects\stream_buffer.o: D:\APPS\Keil539\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\stream_buffer.o: ..\..\App\common\inc\FreeRTOSConfig.h
+.\objects\stream_buffer.o: ..\..\Middleware\freertos\include\projdefs.h
+.\objects\stream_buffer.o: ..\..\Middleware\freertos\include\portable.h
+.\objects\stream_buffer.o: ..\..\Middleware\freertos\include\deprecated_definitions.h
+.\objects\stream_buffer.o: ..\..\Middleware\freertos\portable\RVDS\ARM_CM4F\portmacro.h
+.\objects\stream_buffer.o: ..\..\Middleware\freertos\include\mpu_wrappers.h
+.\objects\stream_buffer.o: ..\..\Middleware\freertos\include\task.h
+.\objects\stream_buffer.o: ..\..\Middleware\freertos\include\list.h
+.\objects\stream_buffer.o: ..\..\Middleware\freertos\include\stream_buffer.h

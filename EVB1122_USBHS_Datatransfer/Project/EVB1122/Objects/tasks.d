@@ -1,0 +1,16 @@
+.\objects\tasks.o: ..\..\Middleware\freertos\tasks.c
+.\objects\tasks.o: D:\APPS\Keil539\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\tasks.o: D:\APPS\Keil539\ARM\ARMCC\Bin\..\include\string.h
+.\objects\tasks.o: ..\..\Middleware\freertos\include\FreeRTOS.h
+.\objects\tasks.o: D:\APPS\Keil539\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\tasks.o: D:\APPS\Keil539\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\tasks.o: ..\..\App\common\inc\FreeRTOSConfig.h
+.\objects\tasks.o: ..\..\Middleware\freertos\include\projdefs.h
+.\objects\tasks.o: ..\..\Middleware\freertos\include\portable.h
+.\objects\tasks.o: ..\..\Middleware\freertos\include\deprecated_definitions.h
+.\objects\tasks.o: ..\..\Middleware\freertos\portable\RVDS\ARM_CM4F\portmacro.h
+.\objects\tasks.o: ..\..\Middleware\freertos\include\mpu_wrappers.h
+.\objects\tasks.o: ..\..\Middleware\freertos\include\task.h
+.\objects\tasks.o: ..\..\Middleware\freertos\include\list.h
+.\objects\tasks.o: ..\..\Middleware\freertos\include\timers.h
+.\objects\tasks.o: ..\..\Middleware\freertos\include\stack_macros.h
