@@ -1,0 +1,39 @@
+{
+  "source": "D:\\Iclegend\\process_data\\RadarData\\2026_11_29_14_38_11\\RadarData_2026_11_29_14_38_11.dat",
+  "config": "D:\\Iclegend\\process_data\\RadarData\\2026_11_29_14_38_11\\FILE_Radar_Config.ini",
+  "outer_type_counts": {
+    "0": 40506,
+    "128": 1265,
+    "129": 1265
+  },
+  "checksum_valid_fft_packets": 40506,
+  "duplicate_packets": 0,
+  "shape": [
+    1266,
+    2,
+    16,
+    8
+  ],
+  "complete_frames": 1265,
+  "missing_rx_chirp": 6,
+  "first_last_id_mod16": [
+    11,
+    12
+  ],
+  "selected_chirp": 0,
+  "selected_bin": 2,
+  "bin_spacing_m": 0.6682703823454483,
+  "nominal_frame_rate_hz": 50.0,
+  "contiguous_plot_frame_indices": [
+    1,
+    1265
+  ],
+  "spectrum_samples": 1265,
+  "fft_spacing_hz": 0.039525691699604744,
+  "diagnostic_peaks_hz": {
+    "rx0_Respiration band": 0.2766798418972332,
+    "rx0_Heart band": 0.8300395256916996,
+    "rx1_Respiration band": 0.11857707509881424,
+    "rx1_Heart band": 0.8695652173913043
+  }
+}
