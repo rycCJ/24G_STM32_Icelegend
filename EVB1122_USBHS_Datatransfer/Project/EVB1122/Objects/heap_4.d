@@ -1,0 +1,13 @@
+.\objects\heap_4.o: ..\..\Middleware\freertos\portable\MemMang\heap_4.c
+.\objects\heap_4.o: D:\APPS\Keil539\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\heap_4.o: ..\..\Middleware\freertos\include\FreeRTOS.h
+.\objects\heap_4.o: D:\APPS\Keil539\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\heap_4.o: D:\APPS\Keil539\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\heap_4.o: ..\..\App\common\inc\FreeRTOSConfig.h
+.\objects\heap_4.o: ..\..\Middleware\freertos\include\projdefs.h
+.\objects\heap_4.o: ..\..\Middleware\freertos\include\portable.h
+.\objects\heap_4.o: ..\..\Middleware\freertos\include\deprecated_definitions.h
+.\objects\heap_4.o: ..\..\Middleware\freertos\portable\RVDS\ARM_CM4F\portmacro.h
+.\objects\heap_4.o: ..\..\Middleware\freertos\include\mpu_wrappers.h
+.\objects\heap_4.o: ..\..\Middleware\freertos\include\task.h
+.\objects\heap_4.o: ..\..\Middleware\freertos\include\list.h

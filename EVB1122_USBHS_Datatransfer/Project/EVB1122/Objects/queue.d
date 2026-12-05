@@ -1,0 +1,15 @@
+.\objects\queue.o: ..\..\Middleware\freertos\queue.c
+.\objects\queue.o: D:\APPS\Keil539\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\queue.o: D:\APPS\Keil539\ARM\ARMCC\Bin\..\include\string.h
+.\objects\queue.o: ..\..\Middleware\freertos\include\FreeRTOS.h
+.\objects\queue.o: D:\APPS\Keil539\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\queue.o: D:\APPS\Keil539\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\queue.o: ..\..\App\common\inc\FreeRTOSConfig.h
+.\objects\queue.o: ..\..\Middleware\freertos\include\projdefs.h
+.\objects\queue.o: ..\..\Middleware\freertos\include\portable.h
+.\objects\queue.o: ..\..\Middleware\freertos\include\deprecated_definitions.h
+.\objects\queue.o: ..\..\Middleware\freertos\portable\RVDS\ARM_CM4F\portmacro.h
+.\objects\queue.o: ..\..\Middleware\freertos\include\mpu_wrappers.h
+.\objects\queue.o: ..\..\Middleware\freertos\include\task.h
+.\objects\queue.o: ..\..\Middleware\freertos\include\list.h
+.\objects\queue.o: ..\..\Middleware\freertos\include\queue.h
